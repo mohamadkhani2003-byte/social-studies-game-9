@@ -1,0 +1,16 @@
+
+@font-face{font-family:'BTitr';src:url('BTitr.ttf');}
+@font-face{font-family:'BNazanin';src:url('BNazanin.ttf');}
+body{font-family:'BNazanin';background:#eef5e8;text-align:center;}
+#title{font-family:'BTitr';font-size:36px;margin:0;}
+.qtext{font-family:'BTitr';font-size:24px;margin-top:10px;}
+.circle{width:70px;height:70px;border-radius:50%;background:white;
+display:flex;justify-content:center;align-items:center;
+font-family:'BTitr';font-size:22px;}
+#dropZone{margin-top:15px;border:3px dashed #aaa;padding:30px;border-radius:20px;
+font-family:'BNazanin';color:#777;font-size:22px;}
+.option{font-family:'BNazanin';background:white;margin:10px auto;width:70%;
+padding:15px;border-radius:15px;box-shadow:0 0 5px #999;cursor:grab;font-size:20px;
+font-weight:bold;}
+.correctFX{box-shadow:0 0 20px 5px #0f0;}
+.wrongFX{box-shadow:0 0 20px 5px red;}
